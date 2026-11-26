@@ -1,5 +1,17 @@
 <div align="center">
 
+ <a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/stargazers">
+    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Digital-Image-Processing?style=social&cacheSeconds=60" alt="GitHub Stars">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/forks">
+    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Digital-Image-Processing?style=social&cacheSeconds=60" alt="GitHub Forks">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/commits">
+    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Digital-Image-Processing?style=flat-square" alt="Last Commit">
+  </a>
+</div>
+
+---
 # 🔬 DIGITAL IMAGE PROCESSING
 
 ### MATLAB Implementation | Image Analysis | Computer Vision Fundamentals
@@ -28,16 +40,7 @@ A collection of MATLAB programs demonstrating digital image processing technique
 
 <br><br>
 
-  <a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Digital-Image-Processing?style=social&cacheSeconds=60" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Digital-Image-Processing?style=social&cacheSeconds=60" alt="GitHub Forks">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Digital-Image-Processing?style=flat-square" alt="Last Commit">
-  </a>
-</div>
+ 
 
 ---
 
