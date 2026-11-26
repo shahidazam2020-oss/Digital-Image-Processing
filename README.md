@@ -12,382 +12,514 @@
 </div>
 
 ---
+
+<div align="center">
+
 # 🔬 DIGITAL IMAGE PROCESSING
 
-### MATLAB Implementation | Image Analysis | Computer Vision Fundamentals
+### MATLAB Implementation | Image Enhancement | Computer Vision
 
-**Transforming digital images into meaningful visual information through MATLAB programming.**
+**A Practical Collection of Digital Image Processing Algorithms and MATLAB Programs**
 
-A collection of MATLAB programs demonstrating digital image processing techniques, algorithm implementation, and practical experimentation with digital images.
-
-<br>
-
-<a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing">
-  <img src="https://img.shields.io/badge/📂_EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
-</a>
-<a href="https://github.com/shahidazam2020-oss/Digital-Image-Processing/issues">
-  <img src="https://img.shields.io/badge/🐛_REPORT_AN_ISSUE-EA4335?style=for-the-badge&logo=github&logoColor=white" alt="Report an Issue">
-</a>
-<a href="https://www.mathworks.com/products/matlab.html">
-  <img src="https://img.shields.io/badge/⚡_MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
-</a>
+Explore, implement, and understand fundamental digital image processing techniques through hands-on MATLAB programming.
 
 <br>
-<img src="https://img.shields.io/badge/Language-MATLAB-orange?style=flat-square&logo=mathworks" alt="MATLAB">
-<img src="https://img.shields.io/badge/Domain-Digital%20Image%20Processing-0A66C2?style=flat-square" alt="Digital Image Processing">
-<img src="https://img.shields.io/badge/Focus-Image%20Analysis-2EA44F?style=flat-square" alt="Image Analysis">
-<img src="https://img.shields.io/badge/Repository-Open%20for%20Exploration-8250DF?style=flat-square" alt="Repository Status">
 
-<br><br>
+[![MATLAB](https://img.shields.io/badge/MATLAB-Programming-orange?style=for-the-badge&logo=mathworks&logoColor=white)](https://www.mathworks.com/products/matlab.html)
+[![GitHub Stars](https://img.shields.io/github/stars/shahidazam2020-oss/Digital-Image-Processing?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss/Digital-Image-Processing/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/shahidazam2020-oss/Digital-Image-Processing?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss/Digital-Image-Processing/forks)
+[![GitHub Issues](https://img.shields.io/github/issues/shahidazam2020-oss/Digital-Image-Processing?style=for-the-badge)](https://github.com/shahidazam2020-oss/Digital-Image-Processing/issues)
 
- 
-
----
-
-## 📊 PROJECT DASHBOARD
-
-<table>
-<tr>
-<td align="center" width="33%">
-<h3>🧮</h3>
-<strong>MATLAB Programs</strong>
-<br>
-Practical implementations
-</td>
-<td align="center" width="33%">
-<h3>🖼️</h3>
-<strong>Image Processing</strong>
-<br>
-Digital image operations
-</td>
-<td align="center" width="33%">
-<h3>🎓</h3>
-<strong>Learning & Research</strong>
-<br>
-Algorithm exploration
-</td>
-</tr>
-</table>
-
-> **Project Vision:** Build a practical programming resource for understanding digital image processing through MATLAB code, experimentation, and hands-on implementation.
-
-## 📌 TABLE OF CONTENTS
-
-* [🚀 Overview](#-overview)
-* [🎯 Project Objectives](#-project-objectives)
-* [🧠 Core Concepts](#-core-concepts)
-* [🛠️ Technology Stack](#️-technology-stack)
-* [⚙️ Getting Started](#️-getting-started)
-* [💻 Running the Programs](#-running-the-programs)
-* [📂 Repository Structure](#-repository-structure)
-* [🎓 Learning Outcomes](#-learning-outcomes)
-* [🤝 Contributing](#-contributing)
-* [📬 Connect With Me](#-connect-with-me)
-
----
-
-## 🚀 OVERVIEW
-
-**Digital Image Processing** is a MATLAB-based programming repository focused on implementing and exploring techniques used to process, manipulate, and analyze digital images.
-
-The repository brings together practical MATLAB programs that can help students, developers, and computing enthusiasts strengthen their understanding of image processing concepts through code.
-
-### ✨ What Makes This Project Valuable?
-
-* **Practical Implementation:** Explore image processing through MATLAB programs rather than theory alone.
-* **Algorithm Exploration:** Understand how computational techniques can be applied to digital images.
-* **Hands-On Learning:** Experiment with program logic, parameters, and image-processing operations.
-* **Academic Support:** Use the repository as a reference while studying computer science, image processing, and related subjects.
-* **Developer Resource:** Explore the implementation of image-processing concepts and adapt suitable programs for learning projects.
-
-Whether you are strengthening your programming fundamentals or exploring computer vision, this repository provides a starting point for practical experimentation.
-
-## 🎯 PROJECT OBJECTIVES
-
-The project aims to:
-
-* Develop practical MATLAB programming skills.
-* Explore the computational foundations of digital image processing.
-* Understand how algorithms transform and analyze image data.
-* Encourage experimentation, problem-solving, and algorithmic thinking.
-* Build a useful reference for students and developers interested in image processing.
-
-## 🧠 CORE CONCEPTS
-
-Digital image processing encompasses several important areas. Depending on the programs available in this repository, relevant concepts may include the following:
-
-| Concept                     | Description                                               |
-| --------------------------- | --------------------------------------------------------- |
-| 🖼️ Image Representation    | Understanding digital images and pixel-based data         |
-| 🎨 Image Transformation     | Applying operations that modify image properties          |
-| 📊 Image Enhancement        | Improving visual characteristics and interpretability     |
-| 🔍 Image Analysis           | Examining image information through computational methods |
-| 📐 Mathematical Operations  | Applying numerical and mathematical techniques to images  |
-| 💻 Algorithm Implementation | Translating image-processing concepts into MATLAB code    |
-
-*Note: This table describes the broader field of digital image processing, not a verified inventory of every implemented program.*
-
-## 🛠️ TECHNOLOGY STACK
-
-<div align="left">
-
-<img src="https://img.shields.io/badge/MATLAB-Programming%20Language-orange?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
-<img src="https://img.shields.io/badge/Image%20Processing-Computational%20Imaging-0076A8?style=for-the-badge" alt="Image Processing">
-<img src="https://img.shields.io/badge/GitHub-Version%20Control-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+[![Repository](https://img.shields.io/badge/Explore-Repository-blue?style=flat-square&logo=github)](https://github.com/shahidazam2020-oss/Digital-Image-Processing)
+[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
+[![ResearchGate](https://img.shields.io/badge/Research-ResearchGate-green?style=flat-square&logo=researchgate)](https://www.researchgate.net/profile/Shahid-Azam-5)
 
 </div>
 
-**Primary technology:** MATLAB
+---
 
-MATLAB provides a numerical computing environment for implementing mathematical algorithms, processing image data, and experimenting with computational techniques.
+## 📌 Table of Contents
 
-Some programs may require the MATLAB Image Processing Toolbox, depending on the functions they use.
+- [📖 About the Project](#-about-the-project)
+- [🎯 Project Objectives](#-project-objectives)
+- [✨ Key Features](#-key-features)
+- [🧠 Core Image Processing Areas](#-core-image-processing-areas)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📂 Repository Structure](#-repository-structure)
+- [⚙️ Installation and Setup](#️-installation-and-setup)
+- [▶️ Running the Programs](#️-running-the-programs)
+- [🖼️ Sample Resources](#️-sample-resources)
+- [📊 Technical Scope](#-technical-scope)
+- [🚀 Future Development Roadmap](#-future-development-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📚 Learning Outcomes](#-learning-outcomes)
+- [👨‍💻 About the Author](#-about-the-author)
+- [📬 Connect](#-connect)
+- [⭐ Support the Project](#-support-the-project)
 
-## ⚙️ GETTING STARTED
+---
 
-Follow these steps to explore the repository on your local machine.
+## 📖 About the Project
+
+**Digital Image Processing** is a MATLAB-based repository containing practical implementations of fundamental image processing techniques.
+
+The project explores how digital images can be processed, enhanced, transformed, analyzed, and compressed using computational methods and MATLAB programming.
+
+It includes chapter-wise MATLAB scripts, sample image datasets, and image-processing outputs that demonstrate practical experimentation with different techniques.
+
+The repository is intended to support students, researchers, developers, and computer vision enthusiasts who want to strengthen their understanding of digital image processing through implementation.
+
+### 💡 Project Vision
+
+To develop a practical learning resource that connects the mathematical foundations of digital image processing with MATLAB-based programming and experimentation.
+
+---
+
+## 🎯 Project Objectives
+
+The primary objectives are:
+
+- Understand the mathematical foundations of digital image processing.
+- Implement image processing techniques using MATLAB.
+- Explore image enhancement and filtering operations.
+- Understand histogram-based image processing.
+- Experiment with image transformations and analysis.
+- Explore image compression and quality variations.
+- Develop practical programming and algorithmic problem-solving skills.
+- Establish a foundation for advanced computer vision applications.
+
+---
+
+## ✨ Key Features
+
+| Feature | Description |
+|---|---|
+| 🖼️ Image Processing | Practical operations for manipulating digital images. |
+| 🎨 Image Enhancement | Techniques for improving image appearance and contrast. |
+| 📊 Histogram Processing | Exploration of image intensity distributions and histogram-based operations. |
+| 🔍 Filtering | Practical experiments with image filtering techniques. |
+| 📐 Edge Detection | Exploration of image boundaries and edge information. |
+| 🧩 Image Segmentation | Study of methods for separating image regions and objects. |
+| ⚙️ Morphological Operations | Exploration of shape-based image processing. |
+| 🔄 Image Transformation | Mathematical operations for modifying image properties. |
+| 🗜️ Image Compression | Practical image compression experiments with different quality settings. |
+| 💻 MATLAB Scripts | Chapter-wise implementations using MATLAB `.m` files. |
+
+---
+
+## 🧠 Core Image Processing Areas
+
+The repository covers practical work associated with several important areas of digital image processing.
+
+### 1. 🖼️ Image Fundamentals
+
+- Digital image representation
+- Pixel-based image data
+- Image reading and display
+- Image dimensions and properties
+- Basic image manipulation
+
+### 2. 🎨 Image Enhancement
+
+- Contrast enhancement
+- Brightness adjustment
+- Image intensity manipulation
+- Histogram equalization
+- Visual image improvement
+
+### 3. 🔍 Image Filtering
+
+- Mean filtering
+- Noise reduction concepts
+- Spatial filtering
+- Image smoothing
+- Filter-based image processing
+
+### 4. 📐 Edge Detection
+
+- Edge identification
+- Image boundary detection
+- Gradient-based processing
+- Edge information extraction
+
+### 5. 🧩 Image Segmentation
+
+- Image region separation
+- Object and background distinction
+- Segmentation concepts
+- Region-based image analysis
+
+### 6. ⚙️ Morphological Processing
+
+- Shape-based image operations
+- Structural image manipulation
+- Object boundary processing
+- Morphological image analysis
+
+### 7. 🗜️ Image Compression
+
+- Lossless compression
+- Lossy compression
+- JPEG quality variations
+- Compressed image comparison
+- Image storage optimization
+
+### 8. 🔄 Image Transformations
+
+- Image conversion
+- Pixel-level transformations
+- Mathematical image operations
+- Image representation changes
+
+*Note: These categories describe the repository's subject areas and broader technical scope. Consult the individual MATLAB scripts to identify the exact implementation available for each technique.*
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| MATLAB | Primary programming and numerical computing environment |
+| MATLAB Image Processing Toolbox | Image processing functions where required |
+| MATLAB `.m` Scripts | Algorithm implementation |
+| TIFF / JPEG / PNG | Sample image formats |
+| Git & GitHub | Version control and project hosting |
+
+### Primary Environment
+
+[![MATLAB](https://img.shields.io/badge/MATLAB-MathWorks-orange?style=flat-square&logo=mathworks)](https://www.mathworks.com/)
+[![Git](https://img.shields.io/badge/Git-Version_Control-red?style=flat-square&logo=git)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/)
+
+---
+
+## 📂 Repository Structure
+
+The repository contains chapter-wise MATLAB programs and supporting image resources.
+
+```text
+Digital-Image-Processing/
+│
+├── README.md
+│
+├── chapter_01.m
+│
+├── chapter_02_01.m
+├── chapter_02_02.m
+├── chapter_02_03.m
+├── chapter_02_04.m
+├── chapter_02_05.m
+├── chapter_02_06.m
+│
+├── chapter_03_01.m
+├── chapter_03_02.m
+├── chapter_03_03.m
+├── chapter_03_04.m
+├── chapter_03_05.m
+│
+├── chapter_04_01.m
+├── chapter_04_02.m
+├── chapter_04_03.m
+├── chapter_04_04.m
+├── chapter_04_05.m
+│
+├── chapter_05_01.m
+├── chapter_05_02.m
+├── chapter_05_03.m
+├── chapter_05_04.m
+├── chapter_05_05.m
+├── chapter_05_06.m
+│
+├── chapter_06_01.m
+├── chapter_06_02.m
+├── chapter_06_03.m
+├── chapter_06_04.m
+├── chapter_06_05.m
+│
+├── chapter_07_01.m
+├── chapter_07_02.m
+├── chapter_07_03.m
+├── chapter_07_04.m
+├── chapter_07_05.m
+│
+├── chapter_08_01.m
+├── chapter_08_02.m
+├── chapter_08_03.m
+├── chapter_08_04.m
+├── chapter_08_05.m
+│
+├── Sample Images/
+│   ├── Converted_img.jpg
+│   ├── Mean_Filter.JPG
+│   ├── Fig0241(c)(einstein high contrast).tif
+│   ├── Fig0630(01)(strawberries_fullcolor).tif
+│   └── Other TIFF and PNG images
+│
+├── Image Compression Outputs/
+│   ├── compressed_image.jpg
+│   ├── compressed_quality_100.jpg
+│   ├── compressed_quality_25.jpg
+│   ├── leenaNoice.png
+│   └── lossless_compressed_image.png
+│
+└── FInal Term DIP.docx
+```
+
+*The structure above groups the existing repository files by purpose for readability. The sample images and MATLAB scripts retain their original filenames.*
+
+---
+
+## ⚙️ Installation and Setup
 
 ### Prerequisites
 
-* MATLAB installed on your computer.
-* Basic familiarity with MATLAB scripts and programming.
-* The MATLAB Image Processing Toolbox, if required by a particular program.
-* Git, or the ability to download repository files directly from GitHub.
+Before running the programs, make sure you have:
+
+- MATLAB installed.
+- Basic knowledge of MATLAB programming.
+- MATLAB Image Processing Toolbox, if required by a particular script.
+- Git installed (optional, for cloning the repository).
 
 ### Step 1 — Clone the Repository
 
-Open a terminal or command prompt and execute:
+Open your terminal or command prompt:
 
 ```bash
 git clone https://github.com/shahidazam2020-oss/Digital-Image-Processing.git
 ```
 
-### Step 2 — Navigate to the Project Directory
+### Step 2 — Navigate to the Repository
 
 ```bash
 cd Digital-Image-Processing
 ```
 
-### Step 3 — Open MATLAB
+### Step 3 — Open the Project in MATLAB
 
-Launch MATLAB and set the current working directory to the downloaded repository folder.
+Launch MATLAB and select the downloaded repository folder as your current working directory.
 
-Alternatively, download the repository as a ZIP file using the **Code → Download ZIP** option on GitHub.
+---
 
-## 💻 RUNNING THE PROGRAMS
+## ▶️ Running the Programs
 
-To execute a MATLAB program:
+Follow these steps:
 
-1. Open the repository folder.
-2. Locate the `.m` file you want to explore.
-3. Open the file in the MATLAB Editor.
-4. Review the code and identify any required input images or dependencies.
-5. Run the script using the **Run** button or the appropriate MATLAB command.
-6. Examine the output and experiment with the implementation.
+1. Open the repository in MATLAB.
+2. Locate the required `.m` file.
+3. Open the script in the MATLAB Editor.
+4. Check whether the script requires a particular input image.
+5. Confirm that the image is available in the current working directory or update its path.
+6. Run the script.
+7. Review the output and experiment with the code.
 
-### Example MATLAB Workflow
+### Example MATLAB Code
 
 ```matlab
-% Example: Read and display a digital image
+% Read an image
+imageData = imread('Converted_img.jpg');
 
-imageData = imread('sample_image.png');
-
+% Display the original image
 figure;
 imshow(imageData);
-title('Digital Image Processing');
+
+% Add a title
+title('Original Digital Image');
 ```
 
-**Important:** This is an illustrative example, not a claim that `sample_image.png` is included in the repository. Replace the filename with the path to an image available on your system.
+### Example: Mean Filtering
 
-## 📂 REPOSITORY STRUCTURE
+```matlab
+% Read the input image
+I = imread('Converted_img.jpg');
 
-The repository contains MATLAB programs related to digital image processing.
+% Apply a mean filter
+filteredImage = imfilter(I, fspecial('average', [3 3]));
 
-Explore the actual folders and files to identify the available implementations.
+% Display results
+figure;
 
-```text
-Digital-Image-Processing/
-│
-├── MATLAB Programs
-│   └── Image processing implementations (.m)
-│
-├── Input Images (if provided)
-│
-└── README.md
+subplot(1,2,1);
+imshow(I);
+title('Original Image');
+
+subplot(1,2,2);
+imshow(filteredImage);
+title('Mean Filtered Image');
 ```
 
-*Illustrative structure only. Actual folders and filenames may differ.*
-
-## 🎓 LEARNING OUTCOMES
-
-Working with MATLAB image-processing programs can help develop skills in:
-
-* **MATLAB Programming:** Writing, reading, and executing scripts.
-* **Algorithmic Thinking:** Translating computational ideas into working implementations.
-* **Image Representation:** Understanding how images are represented and manipulated digitally.
-* **Problem-Solving:** Testing implementations and investigating unexpected results.
-* **Technical Documentation:** Explaining program functionality and documenting experiments.
-* **Computer Vision Foundations:** Building knowledge relevant to more advanced image-analysis applications.
-
-## 🤝 CONTRIBUTING
-
-Contributions, suggestions, and constructive feedback are welcome.
-
-If you would like to improve this project:
-
-1. Fork the repository.
-2. Create a separate branch for your changes.
-3. Add or improve a MATLAB implementation.
-4. Test your changes before submitting them.
-5. Open a pull request describing your contribution.
-
-### Contribution Ideas
-
-* Improve code readability and comments.
-* Add clear explanations of implemented algorithms.
-* Include sample inputs and output visualizations.
-* Improve error handling and input validation.
-* Add new image-processing implementations.
-* Document dependencies and execution instructions.
-
-Please ensure that contributed code and sample images are shared in accordance with their applicable licenses.
+*These are illustrative examples. They are not intended to replace or describe the exact implementation of every existing chapter script.*
 
 ---
-# 👨‍💻 About Me
-## Shahid Azam
 
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
+## 🖼️ Sample Resources
 
-Institute of Management Sciences, Peshawar, Pakistan
+The repository includes sample image files and image compression outputs for practical experimentation.
 
-I enjoy building complete software systems—from networking and operating system concepts to backend architecture, machine learning, and distributed systems.
+Available resources include:
 
-- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📬 **Contact:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
+- TIFF sample images
+- JPEG images
+- PNG images
+- Mean filtering output
+- Compressed image samples
+- Different JPEG quality outputs
+- Lossless compression output
 
-<p align="center">
-<a href="https://github.com/shahidazam2020-oss">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
-</a>
-<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile">
-</a>
-</p>
+These resources can be used to explore image-processing operations and compare visual results.
 
 ---
-## 📚 About This Repository
 
-This repository was developed as part of my **Digital Image Processing** coursework and practical work.
+## 📊 Technical Scope
 
-The main purpose of this repository is to demonstrate how different image processing techniques can be implemented using **MATLAB** and the **Image Processing Toolbox**.
+Digital image processing connects mathematical concepts with computational image analysis.
 
-The programs are designed to provide practical understanding of how digital images can be enhanced, analyzed, segmented, compressed, transformed, and processed.
+This repository provides a starting point for exploring:
 
----
-## 🛠️ Technologies Used
-
-• MATLAB  
-• MATLAB Image Processing Toolbox  
-• Digital Image Processing Techniques  
-• Fourier Transform  
-• PCA  
-• Image Segmentation  
-• Image Enhancement  
-• Edge Detection  
-• Morphological Processing  
-
-# 📌 Note
-
-These programs were developed primarily for academic and educational purposes. They demonstrate individual Digital Image Processing concepts through practical MATLAB implementations.
-
-The code can be further improved, optimized, and combined to develop larger Computer Vision and Image Processing applications.
-
-# 🚀 Future Improvements
-
-**Possible future improvements include:**
-
-• Adding detailed comments to every MATLAB program
-• Adding sample input and output images
-• Improving code organization
-• Adding result comparisons between algorithms
-• Adding performance evaluation
-• Developing a MATLAB GUI for selected techniques
-• Integrating image processing with Machine Learning
-• Integrating image processing with Deep Learning
+| Technical Area | Learning Focus |
+|---|---|
+| Image Enhancement | Improving visual quality |
+| Spatial Processing | Manipulating pixel information |
+| Filtering | Smoothing and processing images |
+| Histogram Analysis | Understanding intensity distribution |
+| Edge Detection | Identifying image boundaries |
+| Segmentation | Separating image regions |
+| Morphology | Analyzing image shapes |
+| Compression | Reducing image storage requirements |
+| MATLAB Programming | Implementing computational techniques |
 
 ---
-# 📖 Course
 
-**Digital Image Processing**
+## 🚀 Future Development Roadmap
 
-**Practical implementation using MATLAB.**
+The project can be extended with additional professional development features.
 
+### Phase 1 — Documentation
 
-**Interested in programming, computational imaging, and intelligent systems?**
+- [ ] Add detailed explanations to individual MATLAB scripts.
+- [ ] Document the mathematical background of algorithms.
+- [ ] Add prerequisites for each implementation.
+- [ ] Create an algorithm index.
+- [ ] Improve code comments and naming consistency.
 
-Explore the repository, share your feedback, and connect with me to exchange technical ideas.
+### Phase 2 — Project Organization
+
+- [ ] Organize MATLAB scripts into topic-based folders.
+- [ ] Separate input images from generated outputs.
+- [ ] Add reusable MATLAB functions.
+- [ ] Include sample input and output images.
+- [ ] Add a dedicated documentation directory.
+
+### Phase 3 — Testing and Evaluation
+
+- [ ] Add MATLAB unit tests.
+- [ ] Introduce image quality metrics such as MSE and PSNR.
+- [ ] Explore SSIM-based image quality evaluation.
+- [ ] Compare different filtering methods.
+- [ ] Add performance benchmarking where appropriate.
+
+### Phase 4 — Advanced Development
+
+- [ ] Develop a MATLAB GUI for selected algorithms.
+- [ ] Explore advanced computer vision techniques.
+- [ ] Integrate selected image processing workflows with machine learning.
+- [ ] Explore deep learning-based image analysis.
+- [ ] Configure automated testing through GitHub Actions where supported.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+If you want to contribute:
+
+1. Fork this repository.
+2. Create a new branch.
+3. Implement your changes.
+4. Test your MATLAB code.
+5. Add documentation where appropriate.
+6. Submit a pull request explaining your contribution.
+
+### Contribution Guidelines
+
+- Keep MATLAB code readable and organized.
+- Use meaningful variable names.
+- Add comments to explain important operations.
+- Include sample images when necessary.
+- Avoid adding unnecessary or unrelated files.
+- Respect the licensing conditions of external datasets and resources.
+
+---
+
+## 📚 Learning Outcomes
+
+By exploring this repository, developers and students can strengthen their understanding of:
+
+- MATLAB programming.
+- Digital image representation.
+- Image enhancement and filtering.
+- Histogram-based image processing.
+- Image transformations.
+- Image compression concepts.
+- Image analysis and segmentation.
+- Mathematical operations on digital images.
+- Foundations of computer vision.
+
+---
+
+## 👨‍💻 About the Author
+
+### Shahid Azam
+
+**MS Computer Science | Artificial Intelligence Specialization**
+
+Institute of Management Sciences, Peshawar, Pakistan.
+
+My interests include Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and research-oriented software development.
+
+This repository represents practical work and experimentation in Digital Image Processing using MATLAB.
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
+
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Follow-green?style=for-the-badge&logo=researchgate)](https://www.researchgate.net/profile/Shahid-Azam-5)
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6825--8863-green?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0001-6825-8863)
 
 </div>
 
 ---
-# 🤝 Connect With Me
 
-<p align="center">
-<a href="https://github.com/shahidazam2020-oss">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+## ⭐ Support the Project
 
-<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+If you find this repository useful for learning, experimentation, or academic reference, consider supporting its development.
 
-<a href="mailto:shahidazam2020@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-</p>
+- ⭐ Star the repository.
+- 🍴 Fork the project.
+- 🐛 Report issues.
+- 💡 Suggest improvements.
+- 🤝 Contribute new implementations.
+- 📢 Share the project with other learners and developers.
+
+Your support helps improve this educational resource and encourages further development.
 
 ---
-# ⭐ Repository
 
-If you find this project useful for learning or experimentation, consider giving the repository a ⭐.
+<div align="center">
 
-<p align="center">
+### 🔬 Digital Image Processing with MATLAB
 
-**⭐ Star this repository • 🍴 Fork it • 🧠 Explore the code • 🚀 Build something new**
+**Learn • Implement • Experiment • Improve**
 
-</p>
+Made with ❤️ by **Shahid Azam**
 
----
-# 📜 License
-
-This project is intended for educational, research, and experimental purposes.
-
-If you reuse or extend this project, please provide appropriate attribution to the original work and dataset sources where applicable.
-
----
-**Built with curiosity, code, and a passion for computing.**
-
-<sub>Maintained by Shahid Azam | Digital Image Processing with MATLAB</sub>
+[⬆ Back to Top](#-digital-image-processing)
 
 </div>
-
----
-# ⭐ If You Find This Project Useful
-
-If this project helps you understand machine learning for healthcare prediction, consider:
-
-⭐ **Starring the repository**
-
-🍴 **Forking the project**
-
-🐛 **Opening an issue**
-
-💡 **Sharing suggestions**
-
-🤝 **Contributing improvements**
-
----
