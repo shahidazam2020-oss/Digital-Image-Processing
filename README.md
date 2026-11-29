@@ -273,7 +273,7 @@ Digital-Image-Processing/
 
 ### Prerequisites
 
-Before running the programs, make sure you have:
+**Before running the programs, make sure you have:**
 
 - MATLAB installed.
 - Basic knowledge of MATLAB programming.
