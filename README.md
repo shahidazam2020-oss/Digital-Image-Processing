@@ -302,7 +302,7 @@ cd Digital-Image-Processing
 
 ## ▶️ Running the Programs
 
-Follow these steps:
+**Follow these steps:**
 
 1. Open the repository in MATLAB.
 2. Locate the required `.m` file.
