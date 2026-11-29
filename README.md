@@ -296,7 +296,7 @@ cd Digital-Image-Processing
 
 ### Step 3 — Open the Project in MATLAB
 
-Launch MATLAB and select the downloaded repository folder as your current working directory.
+**Launch MATLAB and select the downloaded repository folder as your current working directory.**
 
 ---
 
