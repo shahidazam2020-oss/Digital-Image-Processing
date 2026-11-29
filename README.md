@@ -265,7 +265,7 @@ Digital-Image-Processing/
 └── FInal Term DIP.docx
 ```
 
-*The structure above groups the existing repository files by purpose for readability. The sample images and MATLAB scripts retain their original filenames.*
+**The structure above groups the existing repository files by purpose for readability. The sample images and MATLAB scripts retain their original filenames.**
 
 ---
 
