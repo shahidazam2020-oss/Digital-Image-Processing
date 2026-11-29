@@ -67,7 +67,7 @@
 
 **It includes chapter-wise MATLAB scripts, sample image datasets, and image-processing outputs that demonstrate practical experimentation with different techniques.**
 
-The repository is intended to support students, researchers, developers, and computer vision enthusiasts who want to strengthen their understanding of digital image processing through implementation.
+**The repository is intended to support students, researchers, developers, and computer vision enthusiasts who want to strengthen their understanding of digital image processing through implementation.**
 
 ### 💡 Project Vision
 
