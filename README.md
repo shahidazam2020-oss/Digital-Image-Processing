@@ -171,7 +171,7 @@
 - Mathematical image operations
 - Image representation changes
 
-*Note: These categories describe the repository's subject areas and broader technical scope. Consult the individual MATLAB scripts to identify the exact implementation available for each technique.*
+**Note: These categories describe the repository's subject areas and broader technical scope. Consult the individual MATLAB scripts to identify the exact implementation available for each technique.**
 
 ---
 
