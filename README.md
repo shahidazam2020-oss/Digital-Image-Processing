@@ -63,7 +63,7 @@
 
 **Digital Image Processing** is a MATLAB-based repository containing practical implementations of fundamental image processing techniques.
 
-The project explores how digital images can be processed, enhanced, transformed, analyzed, and compressed using computational methods and MATLAB programming.
+**The project explores how digital images can be processed, enhanced, transformed, analyzed, and compressed using computational methods and MATLAB programming.**
 
 It includes chapter-wise MATLAB scripts, sample image datasets, and image-processing outputs that demonstrate practical experimentation with different techniques.
 
