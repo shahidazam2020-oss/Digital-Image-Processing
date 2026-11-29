@@ -71,7 +71,7 @@ The repository is intended to support students, researchers, developers, and com
 
 ### 💡 Project Vision
 
-To develop a practical learning resource that connects the mathematical foundations of digital image processing with MATLAB-based programming and experimentation.
+**To develop a practical learning resource that connects the mathematical foundations of digital image processing with MATLAB-based programming and experimentation.**
 
 ---
 
