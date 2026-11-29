@@ -347,7 +347,7 @@ imshow(filteredImage);
 title('Mean Filtered Image');
 ```
 
-*These are illustrative examples. They are not intended to replace or describe the exact implementation of every existing chapter script.*
+**These are illustrative examples. They are not intended to replace or describe the exact implementation of every existing chapter script.**
 
 ---
 
