@@ -195,7 +195,7 @@
 
 ## 📂 Repository Structure
 
-The repository contains chapter-wise MATLAB programs and supporting image resources.
+**The repository contains chapter-wise MATLAB programs and supporting image resources.**
 
 ```text
 Digital-Image-Processing/
