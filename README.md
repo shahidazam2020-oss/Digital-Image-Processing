@@ -109,7 +109,7 @@ The repository is intended to support students, researchers, developers, and com
 
 ## 🧠 Core Image Processing Areas
 
-The repository covers practical work associated with several important areas of digital image processing.
+**The repository covers practical work associated with several important areas of digital image processing.**
 
 ### 1. 🖼️ Image Fundamentals
 
