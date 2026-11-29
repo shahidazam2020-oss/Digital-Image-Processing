@@ -77,7 +77,7 @@ The repository is intended to support students, researchers, developers, and com
 
 ## 🎯 Project Objectives
 
-The primary objectives are:
+**The primary objectives are:**
 
 - Understand the mathematical foundations of digital image processing.
 - Implement image processing techniques using MATLAB.
