@@ -21,7 +21,7 @@
 
 **A Practical Collection of Digital Image Processing Algorithms and MATLAB Programs**
 
-Explore, implement, and understand fundamental digital image processing techniques through hands-on MATLAB programming.
+**Explore, implement, and understand fundamental digital image processing techniques through hands-on MATLAB programming.**
 
 <br>
 
