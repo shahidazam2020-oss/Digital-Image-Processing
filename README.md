@@ -353,7 +353,7 @@ title('Mean Filtered Image');
 
 ## 🖼️ Sample Resources
 
-The repository includes sample image files and image compression outputs for practical experimentation.
+**repository includes sample image files and image compression outputs for practical experimentation.**
 
 Available resources include:
 
