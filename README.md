@@ -391,7 +391,7 @@ title('Mean Filtered Image');
 
 ## 🚀 Future Development Roadmap
 
-The project can be extended with additional professional development features.
+**The project can be extended with additional professional development features.**
 
 ### Phase 1 — Documentation
 
