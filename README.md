@@ -485,7 +485,7 @@ My interests include Artificial Intelligence, Machine Learning, Deep Learning, N
 
 ## ⭐ Support the Project
 
-If you find this repository useful for learning, experimentation, or academic reference, consider supporting its development.
+**If you find this repository useful for learning, experimentation, or academic reference, consider supporting its development.**
 
 - ⭐ Star the repository.
 - 🍴 Fork the project.
