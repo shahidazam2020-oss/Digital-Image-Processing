@@ -429,7 +429,7 @@ title('Mean Filtered Image');
 
 ## 🤝 Contributing
 
-Contributions, suggestions, and improvements are welcome.
+**Contributions, suggestions, and improvements are welcome.**
 
 If you want to contribute:
 
