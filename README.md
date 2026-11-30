@@ -365,7 +365,7 @@ title('Mean Filtered Image');
 - Different JPEG quality outputs
 - Lossless compression output
 
-These resources can be used to explore image-processing operations and compare visual results.
+**These resources can be used to explore image-processing operations and compare visual results.**
 
 ---
 
