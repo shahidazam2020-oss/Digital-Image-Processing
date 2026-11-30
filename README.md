@@ -463,7 +463,7 @@ Institute of Management Sciences, Peshawar, Pakistan.
 
 My interests include Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and research-oriented software development.
 
-This repository represents practical work and experimentation in Digital Image Processing using MATLAB.
+**This repository represents practical work and experimentation in Digital Image Processing using MATLAB.**
 
 ---
 
