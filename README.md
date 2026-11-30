@@ -494,7 +494,7 @@ My interests include Artificial Intelligence, Machine Learning, Deep Learning, N
 - 🤝 Contribute new implementations.
 - 📢 Share the project with other learners and developers.
 
-Your support helps improve this educational resource and encourages further development.
+**Your support helps improve this educational resource and encourages further development.**
 
 ---
 
