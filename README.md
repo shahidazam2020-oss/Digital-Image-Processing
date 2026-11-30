@@ -426,20 +426,6 @@ title('Mean Filtered Image');
 - [ ] Configure automated testing through GitHub Actions where supported.
 
 ---
-
-## 🤝 Contributing
-
-**Contributions, suggestions, and improvements are welcome.**
-
-**If you want to contribute:**
-
-1. Fork this repository.
-2. Create a new branch.
-3. Implement your changes.
-4. Test your MATLAB code.
-5. Add documentation where appropriate.
-6. Submit a pull request explaining your contribution.
-
 ### Contribution Guidelines
 
 - Keep MATLAB code readable and organized.
