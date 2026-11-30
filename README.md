@@ -431,7 +431,7 @@ title('Mean Filtered Image');
 
 **Contributions, suggestions, and improvements are welcome.**
 
-If you want to contribute:
+**If you want to contribute:**
 
 1. Fork this repository.
 2. Create a new branch.
