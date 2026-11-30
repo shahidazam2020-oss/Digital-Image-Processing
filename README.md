@@ -371,7 +371,7 @@ title('Mean Filtered Image');
 
 ## 📊 Technical Scope
 
-Digital image processing connects mathematical concepts with computational image analysis.
+**Digital image processing connects mathematical concepts with computational image analysis.**
 
 This repository provides a starting point for exploring:
 
