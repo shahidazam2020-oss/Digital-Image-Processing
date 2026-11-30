@@ -439,7 +439,7 @@ title('Mean Filtered Image');
 
 ## 📚 Learning Outcomes
 
-By exploring this repository, developers and students can strengthen their understanding of:
+**By exploring this repository, developers and students can strengthen their understanding of:**
 
 - MATLAB programming.
 - Digital image representation.
