@@ -355,7 +355,7 @@ title('Mean Filtered Image');
 
 **repository includes sample image files and image compression outputs for practical experimentation.**
 
-Available resources include:
+**Available resources include:**
 
 - TIFF sample images
 - JPEG images
