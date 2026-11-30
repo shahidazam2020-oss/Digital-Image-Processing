@@ -373,7 +373,7 @@ title('Mean Filtered Image');
 
 **Digital image processing connects mathematical concepts with computational image analysis.**
 
-This repository provides a starting point for exploring:
+**This repository provides a starting point for exploring:**
 
 | Technical Area | Learning Focus |
 |---|---|
